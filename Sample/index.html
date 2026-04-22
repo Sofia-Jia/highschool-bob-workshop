@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Fun To-Do List</title>
+    <!-- Link to external CSS file for styling -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main container for the app -->
+    <div class="container">
+        <!-- App title -->
+        <h1>✨ My Awesome To-Do List ✨</h1>
+        
+        <!-- Input section for adding new tasks -->
+        <div class="input-section">
+            <!-- Text input field where users type their tasks -->
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="What do you need to do today?"
+                aria-label="Task input field"
+            >
+            <!-- Button to add the task to the list -->
+            <button id="addButton" onclick="addTask()">Add Task</button>
+        </div>
+        
+        <!-- Container where all tasks will be displayed -->
+        <ul id="taskList" class="task-list">
+            <!-- Tasks will be added here dynamically by JavaScript -->
+        </ul>
+    </div>
+    
+    <!-- Link to external JavaScript file for functionality -->
+    <script src="script.js"></script>
+</body>
+</html>

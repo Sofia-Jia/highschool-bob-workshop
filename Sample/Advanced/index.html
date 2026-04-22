@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced To-Do List Pro</title>
+    <!-- Link to external CSS file for styling -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main container for the app -->
+    <div class="container">
+        <!-- App header with title and stats -->
+        <header class="app-header">
+            <h1>🚀 Advanced To-Do List Pro</h1>
+            <!-- Task statistics display -->
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalTasks">0</span>
+                    <span class="stat-label">Total</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="completedTasks">0</span>
+                    <span class="stat-label">Done</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="pendingTasks">0</span>
+                    <span class="stat-label">Pending</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Input section for adding new tasks with advanced options -->
+        <div class="input-section">
+            <!-- Text input field where users type their tasks -->
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="What do you need to do today?"
+                aria-label="Task input field"
+            >
+            
+            <!-- Advanced options row -->
+            <div class="advanced-options">
+                <!-- Priority selector -->
+                <select id="prioritySelect" aria-label="Priority level">
+                    <option value="low">🟢 Low Priority</option>
+                    <option value="medium" selected>🟡 Medium Priority</option>
+                    <option value="high">🔴 High Priority</option>
+                </select>
+                
+                <!-- Category selector -->
+                <select id="categorySelect" aria-label="Task category">
+                    <option value="personal">👤 Personal</option>
+                    <option value="work">💼 Work</option>
+                    <option value="shopping">🛒 Shopping</option>
+                    <option value="health">💪 Health</option>
+                    <option value="other">📌 Other</option>
+                </select>
+                
+                <!-- Due date picker -->
+                <input 
+                    type="date" 
+                    id="dueDateInput" 
+                    aria-label="Due date"
+                >
+            </div>
+            
+            <!-- Button to add the task to the list -->
+            <button id="addButton" onclick="addTask()">
+                ➕ Add Task
+            </button>
+        </div>
+
+        <!-- Filter and sort controls -->
+        <div class="controls">
+            <!-- Filter buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterTasks('all')">All</button>
+                <button class="filter-btn" onclick="filterTasks('active')">Active</button>
+                <button class="filter-btn" onclick="filterTasks('completed')">Completed</button>
+            </div>
+            
+            <!-- Sort and search controls -->
+            <div class="sort-search">
+                <!-- Search input -->
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="🔍 Search tasks..."
+                    oninput="searchTasks()"
+                >
+                
+                <!-- Sort selector -->
+                <select id="sortSelect" onchange="sortTasks()" aria-label="Sort tasks">
+                    <option value="date-desc">Newest First</option>
+                    <option value="date-asc">Oldest First</option>
+                    <option value="priority">Priority</option>
+                    <option value="due-date">Due Date</option>
+                    <option value="alphabetical">A-Z</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Container where all tasks will be displayed -->
+        <ul id="taskList" class="task-list">
+            <!-- Tasks will be added here dynamically by JavaScript -->
+        </ul>
+
+        <!-- Pomodoro Timer Section -->
+        <div class="pomodoro-section">
+            <h3>⏱️ Pomodoro Timer</h3>
+            <div class="timer-display" id="timerDisplay">25:00</div>
+            <div class="timer-controls">
+                <button class="timer-btn" id="startBtn" onclick="startTimer()">▶️ Start</button>
+                <button class="timer-btn" id="pauseBtn" onclick="pauseTimer()" disabled>⏸️ Pause</button>
+                <button class="timer-btn" id="resetBtn" onclick="resetTimer()">🔄 Reset</button>
+            </div>
+            <div class="timer-mode">
+                <span id="timerMode">Work Session</span>
+                <span id="sessionCount">Session: 0</span>
+            </div>
+        </div>
+
+        <!-- Action buttons at the bottom -->
+        <div class="action-buttons">
+            <button class="action-btn" onclick="clearCompleted()">
+                🗑️ Clear Completed
+            </button>
+            <button class="action-btn" onclick="exportTasks()">
+                💾 Export Tasks
+            </button>
+        </div>
+    </div>
+    
+    <!-- Link to external JavaScript file for functionality -->
+    <script src="script.js"></script>
+</body>
+</html>
