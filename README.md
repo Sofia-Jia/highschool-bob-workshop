@@ -193,13 +193,10 @@ Want to keep learning?
    - A calculator
    - A quiz game
    - A personal website
-   - A weather app
    - A random joke generator
 3. **Learn more about web development**:
    - [MDN Web Docs](https://developer.mozilla.org) - Great for learning HTML/CSS/JS
-   - [freeCodeCamp](https://www.freecodecamp.org) - Free coding courses
    - [JavaScript.info](https://javascript.info) - Learn JavaScript in depth
-4. **Share your app** with friends and family!
 
 ---
 
