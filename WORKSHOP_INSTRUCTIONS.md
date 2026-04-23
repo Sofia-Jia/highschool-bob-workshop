@@ -141,7 +141,6 @@ The delete button isn't working. Can you check the JavaScript and fix it?
 ### **Ask Questions**
 - "What does this line of code do?"
 - "Why did you use this approach?"
-- "Can you explain how the delete function works?"
 
 ### **Iterate**
 - Start simple, then add features one at a time
@@ -151,12 +150,6 @@ The delete button isn't working. Can you check the JavaScript and fix it?
 ### **Don't Be Afraid to Experiment**
 - Try wild ideas! "Add confetti when I complete a task!"
 - If it doesn't work, you can always ask Bob to undo it
-- Bob can always revert changes if needed
-
-### **Look at the Code**
-- Click on the files in Bob to see what code was created
-- Try to understand what each part does
-- Ask Bob to explain anything confusing
 
 ---
 
