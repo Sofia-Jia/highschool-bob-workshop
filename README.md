@@ -62,14 +62,6 @@ Make it look fun and colorful with good spacing. Add comments in the code to exp
 - Style: "Make it look professional" or "Make it playful with rounded corners"
 - Features: Add "task priority" or "due dates" from the start
 
-**Steps:**
-
-1. In Bob's chat area at the bottom, type or paste your prompt
-2. Press **Enter** and watch Bob create your files!
-3. Bob will create the 3 files you requested
-4. Click **Accept** or **Apply** when Bob shows you the files
-5. You'll see the files appear in the file explorer on the left side of Bob
-
 💡 **Tip:** Start simple! You can always add more features later.
 
 ---
